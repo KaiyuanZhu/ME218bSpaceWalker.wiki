@@ -19,6 +19,14 @@
        TOPPAC.c
            PACSM.c
               SendByte.c
+###Service Intro
+* Lidar.c read data from the LiDAR
+* AlignBeacon.c read data from the IR sensor
+* HallSensor.c read data from 3 hall sensors
+* MotorService.c PWM controls 2 DC motors
+* RPMControl.c PI controller with 2 encoders
+* PWMServo.c controls the ball feeder (servomotor)
+* PWMShooter.c controls the shooter DC motor
 ###State Diagrams
 ![](http://team-space-walk.weebly.com/uploads/7/4/1/0/74105163/5573160.png?750)
 ![](http://team-space-walk.weebly.com/uploads/7/4/1/0/74105163/470232.png?1457242683)
