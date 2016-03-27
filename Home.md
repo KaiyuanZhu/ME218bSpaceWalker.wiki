@@ -1,27 +1,24 @@
 ## Welcome to the ME218bSpaceWalker wiki!
 ###Module Breakdown
-MasterSM.c
-   GamePlaySM.c
-        DrivingSM.c
-           AlignBeacon.c
-              Lidar.c
-           RPMControl.c
-           GoToPollingStation.c
-           CaptureStation.c
-              HallSensor.c
-         
-       ShootingSM.c
-           AlignBeacon.c
-           GoToShootingStation.c
-           RPMControl.c
-           PWMServo.c
-           PWMShooter.c
-
-       MotorService.c
-
-   TOPPAC.c
-       PACSM.c
-          SendByte.c
+    MasterSM.c
+        GamePlaySM.c
+            DrivingSM.c
+               AlignBeacon.c
+                  Lidar.c
+               RPMControl.c
+               GoToPollingStation.c
+               CaptureStation.c
+                  HallSensor.c         
+           ShootingSM.c
+               AlignBeacon.c
+               GoToShootingStation.c
+               RPMControl.c
+               PWMServo.c
+               PWMShooter.c
+           MotorService.c
+       TOPPAC.c
+           PACSM.c
+              SendByte.c
 ###State Diagrams
 ![](http://team-space-walk.weebly.com/uploads/7/4/1/0/74105163/5573160.png?750)
 ![](http://team-space-walk.weebly.com/uploads/7/4/1/0/74105163/470232.png?1457242683)
